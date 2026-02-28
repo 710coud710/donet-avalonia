@@ -1,0 +1,9 @@
+[10:34:11.847] === Test Session Started ===
+[10:34:11.847] Station: STATION_A
+[10:34:11.848] Serial: 
+[10:34:11.848] Time: 2026-02-24 10:34:11
+[10:34:11.848] ================================
+[10:34:11.848] Starting test sequence with 6 steps...
+[10:34:11.849] [Initial Delay] STARTED - Module: DelayStep
+[10:34:11.849] [Initial Delay] FAILED - Delay failed
+[10:34:11.849] === Test ❌ FAILED ===

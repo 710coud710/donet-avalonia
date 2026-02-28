@@ -1,0 +1,67 @@
+{
+  "StationId": "STATION_A",
+  "StationName": "Test Station A",
+  "Version": "1.0.0",
+  "GlobalSettings": {
+    "Timeout": "30000",
+    "LogLevel": "Info"
+  },
+  "TestSteps": [
+    {
+      "Name": "Initial Delay",
+      "ModuleType": "DelayStep",
+      "Timeout": 5000,
+      "Retry": 1,
+      "Parameters": {
+        "DelayMs": 1000
+      }
+    },
+    {
+      "Name": "Check 5V Power",
+      "ModuleType": "VoltageStep",
+      "Timeout": 5000,
+      "Retry": 2,
+      "Parameters": {
+        "ExpectedVoltage": 5.0,
+        "Tolerance": 0.2
+      }
+    },
+    {
+      "Name": "Check 3.3V Power",
+      "ModuleType": "VoltageStep",
+      "Timeout": 5000,
+      "Retry": 2,
+      "Parameters": {
+        "ExpectedVoltage": 3.3,
+        "Tolerance": 0.15
+      }
+    },
+    {
+      "Name": "Continuity Test",
+      "ModuleType": "ContinuityStep",
+      "Timeout": 5000,
+      "Retry": 1,
+      "Parameters": {
+        "MaxResistance": 1.0
+      }
+    },
+    {
+      "Name": "Random Functional Test",
+      "ModuleType": "RandomTestStep",
+      "Timeout": 5000,
+      "Retry": 1,
+      "Parameters": {
+        "PassRate": 85
+      }
+    },
+    {
+      "Name": "Final Delay",
+      "ModuleType": "DelayStep",
+      "Timeout": 5000,
+      "Retry": 1,
+      "Parameters": {
+        "DelayMs": 500
+      }
+    }
+  ]
+}

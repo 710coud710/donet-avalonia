@@ -1,0 +1,45 @@
+[10:34:12.086] === Test Session Started ===
+[10:34:12.092] Station: STATION_A
+[10:34:12.092] Serial: 
+[10:34:12.092] Time: 2026-02-24 10:34:12
+[10:34:12.092] ================================
+[10:34:12.092] Starting test sequence with 6 steps...
+[10:34:12.093] [Initial Delay] STARTED - Module: DelayStep
+[10:34:12.093] [Initial Delay] FAILED - Delay failed
+[10:34:12.093] === Test ❌ FAILED ===
+[10:34:12.312] === Test Session Started ===
+[10:34:12.313] Station: STATION_A
+[10:34:12.313] Serial: 
+[10:34:12.313] Time: 2026-02-24 10:34:12
+[10:34:12.313] ================================
+[10:34:12.314] Starting test sequence with 6 steps...
+[10:34:12.314] [Initial Delay] STARTED - Module: DelayStep
+[10:34:12.316] [Initial Delay] FAILED - Delay failed
+[10:34:12.317] === Test ❌ FAILED ===
+[10:34:12.518] === Test Session Started ===
+[10:34:12.519] Station: STATION_A
+[10:34:12.519] Serial: 
+[10:34:12.519] Time: 2026-02-24 10:34:12
+[10:34:12.519] ================================
+[10:34:12.519] Starting test sequence with 6 steps...
+[10:34:12.519] [Initial Delay] STARTED - Module: DelayStep
+[10:34:12.520] [Initial Delay] FAILED - Delay failed
+[10:34:12.520] === Test ❌ FAILED ===
+[10:34:12.719] === Test Session Started ===
+[10:34:12.719] Station: STATION_A
+[10:34:12.719] Serial: 
+[10:34:12.719] Time: 2026-02-24 10:34:12
+[10:34:12.719] ================================
+[10:34:12.719] Starting test sequence with 6 steps...
+[10:34:12.720] [Initial Delay] STARTED - Module: DelayStep
+[10:34:12.720] [Initial Delay] FAILED - Delay failed
+[10:34:12.720] === Test ❌ FAILED ===
+[10:34:12.935] === Test Session Started ===
+[10:34:12.936] Station: STATION_A
+[10:34:12.936] Serial: 
+[10:34:12.936] Time: 2026-02-24 10:34:12
+[10:34:12.937] ================================
+[10:34:12.937] Starting test sequence with 6 steps...
+[10:34:12.937] [Initial Delay] STARTED - Module: DelayStep
+[10:34:12.937] [Initial Delay] FAILED - Delay failed
+[10:34:12.938] === Test ❌ FAILED ===
